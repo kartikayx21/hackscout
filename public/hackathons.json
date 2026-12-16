@@ -16,42 +16,15 @@
     "prizeText": "350000 INR; total prize pool",
     "prizeAmountINR": 350000.0,
     "teamSize": "1-6",
-    "techStack": [],
+    "techStack": [
+      "Problem Solving",
+      "Innovation Management",
+      "Technical Skills"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1826269",
-    "title": "Enigma 2.0 – 24-Hour National level Hackathon | Riet Jaipur",
-    "organizer": "Rajasthan institute of engineering and technology, Jaipur ",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/enigma-20-24-hour-inter-college-hackathon-riet-jaipur-rajasthan-institute-of-engineering-and-technology-jaipu-1826269",
-    "mode": "Offline",
-    "location": "Rajasthan Institute of Engineering and Technology (RIET), Bhankrota, Ajmer Road, Jaipur, Rajasthan, India",
-    "city": "Jaipur",
-    "state": "Rajasthan",
-    "country": null,
-    "startDate": null,
-    "endDate": "2026-12-16",
-    "registrationDeadline": "2026-12-16",
-    "prizeText": "11000 INR; Trophy, Medal, Goodies, Winner Certificate; 7000 INR; Trophy, Medal, Goodies, Runner-up Certificate; 5000 INR; Trophy, Medal, Goodies, Second Runner-up Certificate",
-    "prizeAmountINR": 23000.0,
-    "teamSize": "2-4",
-    "techStack": [
-      "Artificial Intelligence (AI)",
-      "Machine Learning Concepts",
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
-      "UI/UX Design",
-      "Blockchain Architecture"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1866404",
@@ -76,7 +49,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845918",
@@ -97,15 +70,12 @@
     "teamSize": "1-5",
     "techStack": [
       "Game Design",
-      "Creative Thinking",
-      "Storytelling",
-      "User Experience (UX) Design",
-      "Video Production"
+      "UI/UX Design"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1786652",
@@ -126,12 +96,15 @@
     "teamSize": "2-4",
     "techStack": [
       "Technical Skills",
-      "Problem Solving"
+      "Problem Solving",
+      "Creativity",
+      "Public Speaking",
+      "Teamwork and Collaboration"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1843390",
@@ -152,12 +125,14 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
+      "Anomaly Detection",
+      "Predictive Analytics",
       "Cybersecurity"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1842146",
@@ -178,70 +153,14 @@
     "teamSize": "1",
     "techStack": [
       "JavaScript",
+      "UI/UX Design",
       "HTML",
-      "CSS",
-      "UI/UX Design"
+      "CSS"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1817737",
-    "title": "CodeWarriors India 2026 - National Hackathon",
-    "organizer": "BuildX",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/codewarriors-india-2026-national-hackathon-buildx-1817737",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2026-12-27",
-    "registrationDeadline": "2026-12-17",
-    "prizeText": "Paid Internship opportunities | Incubation Opportunities; Paid Internship opportunities | Incubation Opportunities; Paid Internship opportunities | Incubation Opportunities; .xyz and .cv domain | Verified Certificate | 700$ credits",
-    "prizeAmountINR": null,
-    "teamSize": "1-6",
-    "techStack": [
-      "Artificial Intelligence",
-      "Backend Development",
-      "API Development",
-      "JavaScript",
-      "SDLC"
-    ],
-    "hasInternship": true,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1799092",
-    "title": "AI Vibeathon 1.0",
-    "organizer": "ECHO ENGINEERS",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/ai-vibeathon-2026-promptwars-echo-engineers-echo-engineers-1799092",
-    "mode": "Hybrid",
-    "location": "Delhi, India, Delhi, Delhi, India",
-    "city": "Delhi",
-    "state": "Delhi",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2026-12-19",
-    "registrationDeadline": "2026-12-17",
-    "prizeText": "25000 INR; 10000 INR; 5000 INR; 5000 INR; 3500 INR; 1500 INR",
-    "prizeAmountINR": 50000.0,
-    "teamSize": "1-4",
-    "techStack": [
-      "Artificial Intelligence",
-      "Problem Solving",
-      "Creative Thinking"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1864183",
@@ -251,8 +170,8 @@
     "url": "https://unstop.com/hackathons/hackthedata-neta-ji-shuabsh-university-of-technology-1864183",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-22",
@@ -262,15 +181,15 @@
     "teamSize": "1-2",
     "techStack": [
       "Artificial Intelligence (AI)",
-      "Machine Learning Concepts",
+      "Machine Learning",
       "Python",
       "Predictive Modeling",
-      "Data Science Tools"
+      "Data Science"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847407",
@@ -290,17 +209,15 @@
     "prizeAmountINR": null,
     "teamSize": "1-3",
     "techStack": [
-      "Open Source Intelligence",
       "Digital Forensics",
       "Web Application Security",
       "Reverse Engineering",
-      "Image Recognition",
       "Ethical Hacking"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1851398",
@@ -310,8 +227,8 @@
     "url": "https://unstop.com/hackathons/klymb-ai-hackathon-2026-one-hackathon-two-ways-to-build-klymb-ai-1851398",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-18",
@@ -320,16 +237,14 @@
     "prizeAmountINR": null,
     "teamSize": "1-3",
     "techStack": [
-      "Artificial Intelligence (AI)",
+      "Artificial Intelligence",
       "Workflow Automation",
-      "Git Version Control",
-      "Product Strategy",
-      "Teamwork and Collaboration"
+      "Git"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1800622",
@@ -339,7 +254,7 @@
     "url": "https://unstop.com/hackathons/codathon-vortex-140-institute-of-chemical-technology-mumbai-1800622",
     "mode": "Offline",
     "location": "Institue of chemical Technology, Matunga, Maharashtra, India",
-    "city": "Mumbai",
+    "city": "Matunga",
     "state": "Maharashtra",
     "country": "India",
     "startDate": null,
@@ -352,10 +267,10 @@
       "Problem Solving",
       "Computational Skills"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847086",
@@ -378,12 +293,13 @@
       "Debugging",
       "Root Cause Analysis (RCA)",
       "Log Analysis",
+      "Problem Solving",
       "Unit Testing"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1842576",
@@ -403,12 +319,15 @@
     "prizeAmountINR": 50000.0,
     "teamSize": "4",
     "techStack": [
-      "Problem Solving"
+      "Problem Solving",
+      "Teamwork and Collaboration",
+      "Public Speaking and Presentation Skills",
+      "Creative Thinking"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1836830",
@@ -431,13 +350,12 @@
       "Electric Vehicle Technology",
       "Internet of Things",
       "Artificial Intelligence",
-      "Battery Technology",
       "Embedded Systems"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1820715",
@@ -466,7 +384,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "cf5fb5645ec44de88ee455be936825da",
@@ -477,7 +395,7 @@
     "mode": "Offline",
     "location": "4Seas Nimman Coliving Coworking Space Nimmana Haeminda Road Lane 15 Nimmanhaemin Suthep, Mueang Chiang Mai District, Chiang Mai, Thailand",
     "city": "Chiang Mai",
-    "state": "Chang Wat Chiang Mai",
+    "state": "Chiang Mai",
     "country": "Thailand",
     "startDate": "2026-12-26",
     "endDate": "2026-12-27",
@@ -487,12 +405,40 @@
     "teamSize": "1-4",
     "techStack": [
       "HealthTech",
-      "Longevity"
+      "Blockchain"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1866058",
+    "title": "Shaastra FedEx Hackathon 2027",
+    "organizer": "Indian Institute of Technology (IIT), Madras",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/shaastra-fedex-hackathon-2027-iit-madras-1866058",
+    "mode": "Hybrid",
+    "location": "IIT Madras, Chennai, Tamil Nadu, India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-01-06",
+    "registrationDeadline": "2026-12-19",
+    "prizeText": "50000 INR; Research internship or live internship for IITM Students, Summer internship for non-IITM students; 30000 INR; Research internship or live internship for IITM Students, Summer internship for non-IITM students; 20000 INR; Research internship or live internship for IITM Students, Summer internship for non-IITM students",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "2-4",
+    "techStack": [
+      "Artificial Intelligence (AI)",
+      "Anomaly Detection",
+      "Log Analysis",
+      "Data Interpretation"
+    ],
+    "hasInternship": true,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1832324",
@@ -512,14 +458,14 @@
     "prizeAmountINR": null,
     "teamSize": "4",
     "techStack": [
+      "Problem Solving",
       "Research Skills",
-      "New Product Development",
-      "Technical Presentations"
+      "New Product Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1844967",
@@ -539,10 +485,10 @@
     "prizeAmountINR": 60000.0,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1829674",
@@ -552,8 +498,8 @@
     "url": "https://unstop.com/hackathons/ai-agent-development-enhancement-hackathon-proton-solutions-1829674",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-19",
@@ -562,16 +508,70 @@
     "prizeAmountINR": 24000.0,
     "teamSize": "1-2",
     "techStack": [
-      "Artificial Intelligence (AI)",
+      "Artificial Intelligence",
       "Problem Solving",
       "System Architecture",
-      "Software Testing Life Cycle (STLC)",
+      "Software Testing",
       "Software Documentation"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867646",
+    "title": "Cosmothon Junior",
+    "organizer": "Cosmino",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/cosmothon-junior-cosmino-1867646",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-20",
+    "registrationDeadline": "2026-12-20",
+    "prizeText": null,
+    "prizeAmountINR": null,
+    "teamSize": "1-4",
+    "techStack": [
+      "Ideation",
+      "Project Management"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1866438",
+    "title": "The CodeSolstice ",
+    "organizer": "Netaji Subhas University of Technology (NSUT), Delhi",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/the-codesolstice-netaji-subhas-university-of-technology-nsut-delhi-1866438",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-30",
+    "registrationDeadline": "2026-12-20",
+    "prizeText": null,
+    "prizeAmountINR": null,
+    "teamSize": "2-4",
+    "techStack": [
+      "Creativity",
+      "Problem Solving",
+      "Ideation",
+      "Teamwork and Collaboration"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1829233",
@@ -633,7 +633,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1862855",
@@ -643,8 +643,8 @@
     "url": "https://unstop.com/hackathons/script-wars-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1862855",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-20",
@@ -657,15 +657,12 @@
       "HTML",
       "CSS",
       "UI/UX Design",
-      "GitHub",
-      "HTML",
-      "CSS",
-      "JavaScript"
+      "GitHub"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1861419",
@@ -675,8 +672,8 @@
     "url": "https://unstop.com/hackathons/robotrix-ieee-hackathon-nitk-surathkal-1861419",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-24",
@@ -687,50 +684,13 @@
     "techStack": [
       "Robotics Control Systems",
       "Industrial Automation",
-      "Computer-Aided Design (CAD)",
-      "Robotics Kinematics",
-      "Embedded Systems Design"
+      "CAD",
+      "Embedded Systems"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1860794",
-    "title": "Hacktron 2026  ",
-    "organizer": "Shree Venkateshwara Hi-Tech Engineering College",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/hacktron-2026-shree-venkateshwara-hi-tech-engineering-college-1860794",
-    "mode": "Online",
-    "location": "online",
-    "city": "",
-    "state": "",
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-02-06",
-    "registrationDeadline": "2026-12-20",
-    "prizeText": "100000 INR; Winner Certificate; 50000 INR; Winner Certificate; 25000 INR; Winner Certificate",
-    "prizeAmountINR": 175000.0,
-    "teamSize": "1-4",
-    "techStack": [
-      "Problem Solving",
-      "API Integration",
-      "Critical Thinking",
-      "Innovation Management",
-      "Artificial Intelligence (AI)",
-      "Machine Learning Concepts",
-      "Predictive Analytics",
-      "Geographic Information Systems (GIS)",
-      "Internet of Things (IoT)",
-      "Python Development",
-      "Cybersecurity Frameworks",
-      "Computer Skills"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1821495",
@@ -764,7 +724,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1849206",
@@ -784,16 +744,16 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Machine Learning Concepts",
+      "Software Development",
+      "Machine Learning",
+      "Artificial Intelligence",
       "Python",
-      "Safety Engineering",
-      "Software Development Life Cycle (SDLC)"
+      "Data Analysis"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1849209",
@@ -816,12 +776,12 @@
       "UI/UX Design",
       "UI Prototyping",
       "Wireframing",
-      "Visual Design Principles"
+      "Visual Design"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1798284",
@@ -831,7 +791,7 @@
     "url": "https://unstop.com/hackathons/algoutsav-2027-nit-rourkela-1798284",
     "mode": "Hybrid",
     "location": "National Institute of Technology, Rourkela, Raurkela, Odisha, India",
-    "city": "Raurkela",
+    "city": "Rourkela",
     "state": "Odisha",
     "country": "India",
     "startDate": null,
@@ -847,7 +807,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1834806",
@@ -867,16 +827,16 @@
     "prizeAmountINR": null,
     "teamSize": "3-4",
     "techStack": [
-      "Data Cleaning",
       "Machine Learning",
       "Dashboard Development",
       "Image Recognition",
-      "Data Science Tools"
+      "Data Science",
+      "Data Cleaning"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1823604",
@@ -886,26 +846,24 @@
     "url": "https://unstop.com/hackathons/adaptics-open-innovation-hackathon-makers-need-more-mnm-1823604",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-22",
     "registrationDeadline": "2026-12-20",
-    "prizeText": "1000 INR; 2000 INR; 1380 INR; 1104 INR",
-    "prizeAmountINR": 5484.0,
+    "prizeText": "2000 INR; 2000 INR; 1380 INR; 1104 INR",
+    "prizeAmountINR": 6484.0,
     "teamSize": "1",
     "techStack": [
-      "Ideation",
-      "PowerPoint",
-      "Presentation Design",
       "UI/UX Prototyping",
-      "Artificial Intelligence (AI)"
+      "Artificial Intelligence (AI)",
+      "Ideation"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1820870",
@@ -915,8 +873,8 @@
     "url": "https://unstop.com/hackathons/aws-winter-league-2026-rajiv-gandhi-university-of-knowledge-technologies-rgukt-nuzvid-1820870",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-25",
@@ -925,16 +883,14 @@
     "prizeAmountINR": null,
     "teamSize": "1",
     "techStack": [
-      "AWS (Amazon Web Services)",
-      "Cloud computing",
-      "Serverless Architecture",
-      "Software Documentation",
-      "Web Content Creation"
+      "AWS",
+      "Cloud Computing",
+      "Serverless Architecture"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1810554",
@@ -961,35 +917,61 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
-    "id": "1798677",
-    "title": "OVERCLOCK 2027 || A 24-Hour Hardware Hackathon ",
-    "organizer": "Agnel Charities Fr. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai",
+    "id": "1858769",
+    "title": "VishwaNova 2.0 - National Level Project Hackathon",
+    "organizer": "MIT World Peace University, Pune, Maharashtra",
     "source": "Unstop",
-    "url": "https://unstop.com/hackathons/overclock-agnel-charities-fr-c-rodrigues-institute-of-technology-vashi-navi-mumbai-1798677",
+    "url": "https://unstop.com/hackathons/vishwanova-20-national-level-project-hackathon-mit-world-peace-university-pune-maharashtra-1858769",
     "mode": "Offline",
-    "location": "AGNEL CHARITIES  Fr. C. Rodrigues Institute of Technology, Vashi, Navi Mumbai, Navi Mumbai, Maharashtra, India",
-    "city": "Navi Mumbai",
+    "location": "MIT World Peace University, Pune, Maharashtra, India",
+    "city": "Pune",
     "state": "Maharashtra",
     "country": "India",
     "startDate": null,
-    "endDate": "2027-01-30",
-    "registrationDeadline": "2026-12-20",
-    "prizeText": "25000 INR; 15000 INR; 10000 INR; 25000 INR",
-    "prizeAmountINR": 75000.0,
+    "endDate": "2027-02-11",
+    "registrationDeadline": "2026-12-21",
+    "prizeText": "10000 INR; 10000 INR; 20000 INR; 10000 INR; 6000 INR; 1000 INR; 80000 INR; WINNER; 50000 INR; First Runner Up; 30000 INR; Second Runner Up; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 1000 INR; 1000 INR; 1000 INR",
+    "prizeAmountINR": 300000.0,
     "teamSize": "2-4",
     "techStack": [
-      "Hardware",
-      "Electronics Engineering",
-      "Embedded Systems",
-      "Sensor Integration"
+      "Creative Thinking",
+      "Problem Solving",
+      "New Product Development"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1845929",
+    "title": "Pulse Quest",
+    "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2027-01-03",
+    "registrationDeadline": "2026-12-21",
+    "prizeText": "15000 INR; 10000 INR; 5000 INR",
+    "prizeAmountINR": 30000.0,
+    "teamSize": "1-3",
+    "techStack": [
+      "Machine Learning",
+      "Python",
+      "Jupyter Notebook"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": false,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1861730",
@@ -1010,14 +992,13 @@
     "teamSize": "1-3",
     "techStack": [
       "GitHub",
-      "Software Documentation",
       "Git",
       "SVN"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1865683",
@@ -1046,36 +1027,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1845929",
-    "title": "Pulse Quest",
-    "organizer": "Indian Institute of Technology (IIT), Hyderabad",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/pulse-quest-elan-nvision-2027-iit-hyderabad-1845929",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-01-03",
-    "registrationDeadline": "2026-12-21",
-    "prizeText": "15000 INR; 10000 INR; 5000 INR",
-    "prizeAmountINR": 30000.0,
-    "teamSize": "1-3",
-    "techStack": [
-      "Machine Learning Concepts",
-      "Data Analysis Tools",
-      "Predictive Modeling",
-      "Python",
-      "Jupyter Notebook"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1844916",
@@ -1095,15 +1047,15 @@
     "prizeAmountINR": 150000.0,
     "teamSize": "2-4",
     "techStack": [
-      "Virtual Reality (VR)",
-      "Augmented Reality (AR)",
-      "Unity Engine",
+      "Virtual Reality",
+      "Augmented Reality",
+      "Unity",
       "UI/UX Prototyping"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1853619",
@@ -1125,12 +1077,13 @@
     "techStack": [
       "Artificial Intelligence",
       "Machine Learning",
+      "Problem Solving",
       "GitHub"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850229",
@@ -1159,7 +1112,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850693",
@@ -1183,10 +1136,10 @@
       "Technical Skills",
       "Computer Skills"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850696",
@@ -1207,12 +1160,13 @@
     "teamSize": "2-4",
     "techStack": [
       "System Architecture",
-      "Artificial Intelligence (AI)"
+      "Artificial Intelligence (AI)",
+      "Problem Solving"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1844833",
@@ -1235,7 +1189,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1833609",
@@ -1258,13 +1212,12 @@
       "Artificial Intelligence",
       "Workflow Automation",
       "API Integration",
-      "Python",
-      "PowerPoint"
+      "Python"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1825414",
@@ -1276,7 +1229,7 @@
     "location": "LNCT Group of Colleges, Bhopal, Madhya Pradesh, Bhopal, Madhya Pradesh, India",
     "city": "Bhopal",
     "state": "Madhya Pradesh",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2026-12-26",
     "registrationDeadline": "2026-12-22",
@@ -1284,16 +1237,13 @@
     "prizeAmountINR": 37000.0,
     "teamSize": "1-6",
     "techStack": [
-      "Problem Solving",
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Creativity",
-      "UI/UX Design"
+      "UI/UX Design",
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1866367",
@@ -1319,7 +1269,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1852528",
@@ -1329,8 +1279,8 @@
     "url": "https://unstop.com/hackathons/digital-safety-hackathon-2026-sample-listing-bits-1852528",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-24",
@@ -1339,16 +1289,14 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [
-      "Security Awareness Training",
-      "Incident Reporting",
+      "Security",
       "UI/UX Design",
-      "Data Protection",
-      "Public Speaking and Presentation Skills"
+      "Data Protection"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1848793",
@@ -1368,14 +1316,14 @@
     "prizeAmountINR": 30000.0,
     "teamSize": "2-4",
     "techStack": [
-      "Software Development Life Cycle (SDLC)",
-      "Git Version Control",
+      "Software Development",
+      "Git",
       "UI/UX Design"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1839918",
@@ -1403,7 +1351,7 @@
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1865177",
@@ -1433,7 +1381,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1854634",
@@ -1456,13 +1404,12 @@
       "Artificial Intelligence",
       "Cloud Computing",
       "Vulnerability Assessment",
-      "API Development",
-      "Software Documentation"
+      "API Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1854919",
@@ -1483,14 +1430,13 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
-      "Software Development Life Cycle",
-      "Debugging",
+      "Software Development",
       "Workflow Automation"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1841591",
@@ -1509,11 +1455,14 @@
     "prizeText": "Coupons worth 99$; 1 year .xyz domain; n8n  one month Cloud pro license",
     "prizeAmountINR": null,
     "teamSize": "1",
-    "techStack": [],
+    "techStack": [
+      "Ideation",
+      "Technical Skills"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1794479",
@@ -1543,7 +1492,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1821473",
@@ -1553,8 +1502,8 @@
     "url": "https://unstop.com/hackathons/openverse-26-campus-code-1821473",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-01",
@@ -1563,44 +1512,14 @@
     "prizeAmountINR": 5000.0,
     "teamSize": "1-4",
     "techStack": [
-      "Problem Solving",
       "GitHub",
-      "PowerPoint",
       "UI/UX Prototyping",
-      "Creative Thinking"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1806122",
-    "title": "Defy'27",
-    "organizer": "Vellore Institute of Technology (VIT), Chennai",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/defy27-vellore-institute-of-technology-vit-chennai-1806122",
-    "mode": "Hybrid",
-    "location": "Vellore Institute of Technology, Chennai, Chennai, Tamil Nadu, India",
-    "city": "Chennai",
-    "state": "Tamil Nadu",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2026-12-24",
-    "registrationDeadline": "2026-12-24",
-    "prizeText": "2e+06 INR; Combined value of all prizes: cash prizes plus ElevenLabs, Adaption and Crouton Digital credits. Not all cash.",
-    "prizeAmountINR": 2000000.0,
-    "teamSize": "4-6",
-    "techStack": [
-      "Blockchain",
-      "DeFi",
-      "Smart Contracts",
-      "Artificial Intelligence"
+      "Problem Solving"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1860307",
@@ -1610,8 +1529,8 @@
     "url": "https://unstop.com/hackathons/ai-agent-innovation-challenge-2026-hp-tech-board-1860307",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-25",
@@ -1622,14 +1541,12 @@
     "techStack": [
       "Artificial Intelligence (AI)",
       "Python",
-      "Problem Solving",
-      "Creativity",
-      "Technical Skills"
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1860594",
@@ -1639,8 +1556,8 @@
     "url": "https://unstop.com/hackathons/open-source-code-camp-20-open-source-coding-competition-atal-bihari-vajpayee-indian-institute-of-information--1860594",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-11",
@@ -1650,15 +1567,12 @@
     "teamSize": "1",
     "techStack": [
       "GitHub",
-      "Git Version Control",
-      "Problem Solving",
-      "Software Quality Assurance (QA)",
-      "Collaboration Skills"
+      "Git"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856112",
@@ -1686,7 +1600,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1852831",
@@ -1696,8 +1610,8 @@
     "url": "https://unstop.com/hackathons/ai-agent-hackathon-2026-cosmicraft-labs-1852831",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-27",
@@ -1706,16 +1620,15 @@
     "prizeAmountINR": 50000.0,
     "teamSize": "1-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Problem Solving",
+      "Artificial Intelligence",
       "UI/UX Design",
       "API Integration",
       "Workflow Automation"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850966",
@@ -1725,8 +1638,8 @@
     "url": "https://unstop.com/hackathons/justcodeit-hackathon-justcode-1850966",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-31",
@@ -1741,10 +1654,10 @@
       "Artificial Intelligence (AI)",
       "API Development (REST)"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850647",
@@ -1765,13 +1678,14 @@
     "teamSize": "1-2",
     "techStack": [
       "Ethical Hacking",
-      "Web Application Security Testing",
-      "Digital Forensics"
+      "Web Application Security",
+      "Digital Forensics",
+      "OSINT"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1842145",
@@ -1790,11 +1704,15 @@
     "prizeText": "50000 INR; Rs 25000 + 25000 Ai credit + goodies; 30000 INR; Rs 15000 + 15000 Ai credit + goodies; 20000 INR; Rs 10000 + 10000 Ai credit + goodies",
     "prizeAmountINR": 100000.0,
     "teamSize": "2-6",
-    "techStack": [],
+    "techStack": [
+      "Problem Solving",
+      "Ideation",
+      "Technical Skills"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1759192",
@@ -1817,7 +1735,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1837448",
@@ -1839,15 +1757,15 @@
     "techStack": [
       "Artificial Intelligence",
       "Backend Development",
-      "GitHub",
       "JavaScript",
       "React.js",
-      "Database Management Systems"
+      "Database Management",
+      "Cloud Computing"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1827866",
@@ -1857,8 +1775,8 @@
     "url": "https://unstop.com/hackathons/codepulse-48-national-hackathon-wecodecoders-1827866",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-29",
@@ -1868,16 +1786,14 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence (AI)",
-      "Backend development",
-      "API Development (REST)",
-      "Innovation Management",
-      "Problem Solving",
+      "Backend Development",
+      "API Development",
       "JavaScript"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1821912",
@@ -1887,8 +1803,8 @@
     "url": "https://unstop.com/hackathons/claude-build-challenge-2026-sage-university-bhopal-1821912",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-25",
@@ -1899,14 +1815,41 @@
     "techStack": [
       "Artificial Intelligence (AI)",
       "Conversational AI",
-      "Machine Learning Concepts",
-      "Natural Language Processing (NLP)",
-      "Speed"
+      "Machine Learning",
+      "Natural Language Processing (NLP)"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1868053",
+    "title": "Coding in Christmas",
+    "organizer": "Unstop Igniters Club SRM AP",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/coding-in-christmas-unstop-igniters-club-srm-ap-1868053",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-26",
+    "registrationDeadline": "2026-12-26",
+    "prizeText": null,
+    "prizeAmountINR": null,
+    "teamSize": "1",
+    "techStack": [
+      "Data Structures and Algorithms",
+      "Problem Solving",
+      "GitHub",
+      "Software Development Life Cycle"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1859127",
@@ -1927,14 +1870,12 @@
     "teamSize": "1-2",
     "techStack": [
       "IoT",
-      "System Integration",
-      "Automation Systems",
-      "Payment Gateway"
+      "Payment Gateway Integration"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1849632",
@@ -1946,7 +1887,7 @@
     "location": "S.P. Mandali's, Prin. L. N. Welingkar Institute of Management Development & Research, Mumbai (WeSchool), Mumbai, Maharashtra, India",
     "city": "Mumbai",
     "state": "Maharashtra",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-02-12",
     "registrationDeadline": "2026-12-26",
@@ -1954,19 +1895,14 @@
     "prizeAmountINR": 160000.0,
     "teamSize": "3-6",
     "techStack": [
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Creative Thinking",
-      "Solution Design",
-      "Public Speaking and Presentation Skills",
-      "Creativity",
-      "Software Development Life Cycle (SDLC)",
-      "Artificial Intelligence (AI)"
+      "Artificial Intelligence",
+      "Software Development",
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845013",
@@ -1986,7 +1922,7 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
+      "Artificial Intelligence",
       "Conversational AI",
       "Chatbot Development",
       "Python"
@@ -1994,7 +1930,7 @@
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1843198",
@@ -2013,11 +1949,16 @@
     "prizeText": "15000 INR; 10000 INR; 5000 INR",
     "prizeAmountINR": 30000.0,
     "teamSize": "3-5",
-    "techStack": [],
+    "techStack": [
+      "Innovation Management",
+      "Ideation",
+      "Problem Solving",
+      "Project Management"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1832285",
@@ -2043,10 +1984,10 @@
       "Exploratory Data Analysis",
       "REST API"
     ],
-    "hasInternship": false,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1837310",
@@ -2067,15 +2008,15 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
-      "Python",
       "Financial Markets",
-      "Mathematical Skills",
+      "Python",
+      "Game Theory",
       "Risk Analysis"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1826867",
@@ -2087,7 +2028,7 @@
     "location": "IIT, Delhi, Delhi, India",
     "city": "Delhi",
     "state": "Delhi",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-16",
     "registrationDeadline": "2026-12-26",
@@ -2098,38 +2039,128 @@
       "Artificial Intelligence (AI)",
       "Quantum Computing",
       "Blockchain Technology",
-      "Embedded Systems Design",
+      "Embedded Systems",
       "Financial Modeling"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1807596",
-    "title": "PromptWars X AITH Kanpur ",
-    "organizer": "Dr. Ambedkar Institute of Technology for Divyangjan",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/promptwars-x-aith-dr-ambedkar-institute-of-technology-for-divyangjan-1807596",
-    "mode": "Offline",
-    "location": "Dr Ambedkar institute of technology for divyangjan Up, Kanpur, Kanpur, Uttar Pradesh, India",
-    "city": "Kanpur",
-    "state": "Uttar Pradesh",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2026-12-26",
-    "registrationDeadline": "2026-12-26",
-    "prizeText": "10000 INR; Prize Pool",
-    "prizeAmountINR": 10000.0,
-    "teamSize": "1",
-    "techStack": [
-      "Artificial Intelligence"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867476",
+    "title": "Ai Agent Sprint Hackathon",
+    "organizer": "Product Space",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/ai-agent-sprint-hackathon-product-space-1867476",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-27",
+    "registrationDeadline": "2026-12-27",
+    "prizeText": "25000 INR; 15000 INR; 10000 INR; 50000 INR",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "1-2",
+    "techStack": [
+      "Artificial Intelligence (AI)",
+      "API Integration",
+      "System Architecture",
+      "Problem Solving",
+      "GitHub"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867352",
+    "title": "AI Product Buildathon",
+    "organizer": "Product Space",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/ai-product-buildathon-product-space-1867352",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-27",
+    "registrationDeadline": "2026-12-27",
+    "prizeText": "20000 INR; Certification will be Provided.; 10000 INR; Certification will be Provided.; 5000 INR; Certification will be Provided.; 115000 INR",
+    "prizeAmountINR": 150000.0,
+    "teamSize": "1-2",
+    "techStack": [
+      "Artificial Intelligence (AI)",
+      "API Integration",
+      "System Architecture",
+      "Solution Design",
+      "Git"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867451",
+    "title": "Agentic Product Hackathon",
+    "organizer": "Product Space",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/agentic-product-hackathon-product-space-1867451",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-27",
+    "registrationDeadline": "2026-12-27",
+    "prizeText": "25000 INR; 15000 INR; 10000 INR; 50000 INR",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "1-2",
+    "techStack": [
+      "Artificial Intelligence (AI)",
+      "API Integration",
+      "System Architecture",
+      "Git",
+      "Problem Solving"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867330",
+    "title": "Agentic AI Hackathon ",
+    "organizer": "Product Space",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/agentic-ai-hackathon-product-space-1867330",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-27",
+    "registrationDeadline": "2026-12-27",
+    "prizeText": "30000 INR; 15000 INR; 5000 INR; 50000 INR",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "1-2",
+    "techStack": [
+      "Artificial Intelligence (AI)",
+      "UI/UX Prototyping",
+      "Ideation",
+      "Creativity"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1844897",
@@ -2156,7 +2187,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1830705",
@@ -2166,8 +2197,8 @@
     "url": "https://unstop.com/hackathons/codeatscale-national-hackathon-hackwithpune-1830705",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-07",
@@ -2176,22 +2207,16 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Technical Skills",
-      "Problem Solving",
-      "Creativity",
-      "Teamwork and Collaboration",
-      "Project Management",
-      "Artificial Intelligence (AI)",
-      "Backend development",
+      "Artificial Intelligence",
+      "Backend Development",
       "JavaScript",
-      "API Development (REST)",
-      "Program Evaluation",
+      "API Development",
       "React.js"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1792152",
@@ -2215,13 +2240,13 @@
       "Artificial Intelligence",
       "Internet of Things",
       "Predictive Analytics",
-      "Blockchain Technology",
-      "Sustainability"
+      "Drone Technology",
+      "Blockchain Technology"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "752b3f24fe6c47f495239a08416262f7",
@@ -2246,7 +2271,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "6ab81312cb504b4195e46290f44e7191",
@@ -2269,7 +2294,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1863062",
@@ -2279,8 +2304,8 @@
     "url": "https://unstop.com/hackathons/hacknova-national-level-innovation-and-technology-hackathon-bharat-academix-1863062",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-02-12",
@@ -2290,15 +2315,12 @@
     "teamSize": "1-6",
     "techStack": [
       "Problem Solving",
-      "Creativity",
-      "Technical Skills",
-      "Innovation Management",
-      "Public Speaking and Presentation Skills"
+      "Innovation Management"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847820",
@@ -2318,17 +2340,17 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Backend development",
+      "Artificial Intelligence",
+      "Backend Development",
       "JavaScript",
-      "API Development (REST)",
+      "API Development",
       "UI/UX Design",
-      "Python Development"
+      "Python"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1832179",
@@ -2355,7 +2377,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1832178",
@@ -2365,8 +2387,8 @@
     "url": "https://unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-07",
@@ -2375,16 +2397,16 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Backend development",
+      "Artificial Intelligence",
+      "Backend Development",
       "JavaScript",
-      "API Development (REST)",
+      "API Development",
       "React.js"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1864011",
@@ -2394,8 +2416,8 @@
     "url": "https://unstop.com/hackathons/quackathon-24-hour-coding-agent-hackathon-by-produck-produck-1864011",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-06",
@@ -2406,14 +2428,14 @@
     "techStack": [
       "GitHub",
       "Test Automation",
-      "Backend development",
-      "API Development (REST)",
-      "Cloud computing"
+      "Backend Development",
+      "API Development",
+      "Cloud Computing"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856637",
@@ -2440,30 +2462,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1839159",
-    "title": "SKYVEX'26",
-    "organizer": "Technocrats Institute of Technology",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
-    "mode": "Hybrid",
-    "location": "Technocrats Institute Of Technology, Bhopal, Bhopal, Madhya Pradesh, India",
-    "city": "Bhopal",
-    "state": "Madhya Pradesh",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2027-01-17",
-    "registrationDeadline": "2026-12-29",
-    "prizeText": "50000 INR; 25000 INR; 11000 INR; 14000 INR",
-    "prizeAmountINR": 100000.0,
-    "teamSize": "3-4",
-    "techStack": [],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "409173af22ac40d5aecb47ea06886ab3",
@@ -2479,17 +2478,17 @@
     "startDate": "2027-01-24",
     "endDate": "2027-01-24",
     "registrationDeadline": "2026-12-30",
-    "prizeText": "Arduino Uno Q - An Arduino kit worth $100 for the top three winner; Adaption Credits & Swag Box - $8,000 in Adaption credits ($1,000 each) for 8 winners; Winner - Best ElevenLabs Project; 1st Runner-Up; 2nd Runner-Up; Best Diversity Project; Creator Plan for all Participants; Winner; 1st Runner-Up; 2nd Runner-Up; Best Diversity Project; Winner; 1st Runner-Up; 2nd Runner-Up; Best Innovation Project; Best Open-Source Project; Best Diversity Project; Best Community Impact Project; Best Open-Source Project",
+    "prizeText": "Arduino Uno Q - An Arduino kit worth $100 for the top three winner; Adaption Credits & Swag Box - $8,000 in Adaption credits ($1,000 each) for 8 winners; Winner - Best ElevenLabs Project; 1st Runner-Up; 2nd Runner-Up; Best Diversity Project; Creator Plan for all Participants; Winner; 1st Runner-Up; 2nd Runner-Up; Best Diversity Project; Winner; 1st Runner-Up; 2nd Runner-Up; Best Innovation Project; Best Open-Source Project; Best Diversity Project; Best Community Impact Project; Best Open-Source Project; Participants Credits",
     "prizeAmountINR": 755300.0,
     "teamSize": "1-4",
     "techStack": [
       "Arduino",
-      "Open Source"
+      "ElevenLabs"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "feaf6d51a5ba4774acf1ccaaa1d4b789",
@@ -2508,11 +2507,13 @@
     "prizeText": "Winner - ₹1,25,000 - Additional Innerve Goodies & Merchandise + MLH Winner Pins; First Runner Up - ₹75,000 - Additional Innerve Goodies & Merchandise + MLH Winner Pins; Second Runner Up - ₹50,000 - Additional Innerve Goodies & Merchandise + MLH Winner Pins",
     "prizeAmountINR": null,
     "teamSize": "2-4",
-    "techStack": [],
+    "techStack": [
+      "Machine Learning"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "fd0e448aac74401697c00e7e41745383",
@@ -2531,13 +2532,39 @@
     "prizeText": null,
     "prizeAmountINR": null,
     "teamSize": "1",
-    "techStack": [
-      "Coding"
-    ],
+    "techStack": [],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867112",
+    "title": "Mackathons Primus 2026 | ₹70,000 Prize Pool Hackathon",
+    "organizer": "Pravin Patil College of engineering and Technology Mira Bhayandar",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/mackathons-primus-2026-rs70000-prize-pool-hackathon-pravin-patil-college-of-engineering-and-technology-mira-b-1867112",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2026-12-30",
+    "registrationDeadline": "2026-12-30",
+    "prizeText": null,
+    "prizeAmountINR": null,
+    "teamSize": "1-4",
+    "techStack": [
+      "Problem Solving",
+      "Backend Development",
+      "Database Design",
+      "UI/UX Design"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1838869",
@@ -2567,7 +2594,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1c7af64a076f43d5a088b7b65ae793a3",
@@ -2590,7 +2617,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "c163f2c5e7bb4c7bb7acbdb3c572bfa3",
@@ -2613,7 +2640,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "16159aa9a84d4cddb42554fe5e48fa5a",
@@ -2638,7 +2665,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1858368",
@@ -2663,7 +2690,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1730325",
@@ -2692,7 +2719,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831394",
@@ -2726,7 +2753,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831393",
@@ -2760,7 +2787,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831381",
@@ -2794,7 +2821,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831390",
@@ -2828,7 +2855,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831389",
@@ -2840,7 +2867,7 @@
     "location": "IIIT Bhubaneswar, Bhubaneswar, Odisha, India",
     "city": "Bhubaneswar",
     "state": "Odisha",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-02-06",
     "registrationDeadline": "2026-12-31",
@@ -2849,20 +2876,12 @@
     "teamSize": "2-4",
     "techStack": [
       "Problem Solving",
-      "Technical Skills",
-      "Creativity",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
-      "Communication Skills",
-      "Attention to Detail",
-      "Technical Skills",
-      "Problem Solving",
-      "Critical Thinking"
+      "Technical Skills"
     ],
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1746232",
@@ -2883,12 +2902,13 @@
     "teamSize": "2-4",
     "techStack": [
       "Problem Solving",
-      "Technical Skills"
+      "Technical Skills",
+      "Ideation"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1746142",
@@ -2911,10 +2931,10 @@
       "Problem Solving",
       "Technical Skills"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1746233",
@@ -2937,10 +2957,10 @@
       "Problem Solving",
       "Technical Skills"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847928",
@@ -2960,15 +2980,16 @@
     "prizeAmountINR": 150000.0,
     "teamSize": "2-5",
     "techStack": [
-      "Embedded Systems Design",
-      "Electronics Engineering",
+      "Embedded Systems",
+      "Electronics",
       "Industrial Automation",
-      "Computer-Aided Design (CAD)"
+      "CAD",
+      "Space Tech"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1828645",
@@ -2978,8 +2999,8 @@
     "url": "https://unstop.com/hackathons/interactup-nexus-national-hackathon-interactup-1828645",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2026-12-31",
@@ -2990,14 +3011,13 @@
     "techStack": [
       "UI/UX Design",
       "JavaScript",
-      "Creative Thinking",
       "CSS",
       "HTML"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1828118",
@@ -3009,24 +3029,21 @@
     "location": "TBA, Delhi, Delhi, India",
     "city": "Delhi",
     "state": "Delhi",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-10",
     "registrationDeadline": "2026-12-31",
     "prizeText": "25000 INR; 15000 INR; 10000 INR; 2e+06 INR; For ShortListed Teams",
     "prizeAmountINR": 2050000.0,
-    "teamSize": "3-4",
+    "teamSize": "2-4",
     "techStack": [
       "Innovation Management",
-      "Ideation",
-      "Project proposal",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills"
+      "Ideation"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1827472",
@@ -3036,8 +3053,8 @@
     "url": "https://unstop.com/hackathons/finance-next-hackathon-2026-proton-solutions-1827472",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-30",
@@ -3049,13 +3066,12 @@
       "Fintech",
       "Artificial Intelligence (AI)",
       "Blockchain Technology",
-      "Payment Systems",
-      "Fraud Detection and Prevention"
+      "Payment Systems"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1826401",
@@ -3065,8 +3081,8 @@
     "url": "https://unstop.com/hackathons/ai-codestorm-2026-proton-solutions-1826401",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-31",
@@ -3076,15 +3092,14 @@
     "teamSize": "1-2",
     "techStack": [
       "Artificial Intelligence (AI)",
-      "Machine Learning Concepts",
+      "Machine Learning",
       "Python",
-      "Problem Solving",
       "Natural Language Processing (NLP)"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1817499",
@@ -3105,16 +3120,16 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
-      "System Architecture",
+      "GitHub",
       "UI/UX Design",
-      "JavaScript",
-      "C++",
-      "Machine Learning"
+      "API Development",
+      "HTML",
+      "CSS"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1809486",
@@ -3141,62 +3156,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1761846",
-    "title": "Rabinjathon: Prime 1",
-    "organizer": "Rabinja Squad",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/rabinjathon-prime-1-rabinja-squad-1761846",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-02-12",
-    "registrationDeadline": "2026-12-31",
-    "prizeText": "10000 INR; Prizes upto 10K",
-    "prizeAmountINR": 10000.0,
-    "teamSize": "1-4",
-    "techStack": [
-      "Artificial Intelligence",
-      "Robotics",
-      "UI/UX Design",
-      "Internet of Things"
-    ],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1787722",
-    "title": "The Forge",
-    "organizer": "Hoollow",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/the-forge-hoollow-1787722",
-    "mode": "Offline",
-    "location": "New Delhi, Delhi, Delhi, India",
-    "city": "Delhi",
-    "state": "Delhi",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2027-01-27",
-    "registrationDeadline": "2026-12-31",
-    "prizeText": "5000 INR; Goodies (Including T-shirts, pens, dairies, stickers and a lot more xD); High value coupons and subscriptions; Interview at Hoollow for community internships (Internship certificate will be provided); Official certificates from round-2 participants",
-    "prizeAmountINR": 5000.0,
-    "teamSize": "1-5",
-    "techStack": [
-      "Cybersecurity",
-      "Ethical Hacking",
-      "Network Security"
-    ],
-    "hasInternship": true,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1835583",
@@ -3208,24 +3168,18 @@
     "location": "St. Peter's Engineering College, Quthbullapur, Telangana, India",
     "city": "Quthbullapur",
     "state": "Telangana",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-01",
     "registrationDeadline": "2027-01-01",
     "prizeText": null,
     "prizeAmountINR": null,
     "teamSize": "3-5",
-    "techStack": [
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Software Development Life Cycle (SDLC)",
-      "Project Management",
-      "Technical Presentations"
-    ],
-    "hasInternship": null,
+    "techStack": [],
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1814983",
@@ -3237,7 +3191,7 @@
     "location": "Hindustan Institute of Technology & Science, Chennai, Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-08",
     "registrationDeadline": "2027-01-01",
@@ -3245,17 +3199,12 @@
     "prizeAmountINR": null,
     "teamSize": "3-4",
     "techStack": [
-      "Ideation",
-      "Problem Solving",
-      "Creativity",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills",
       "Electronics Engineering"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1854332",
@@ -3284,7 +3233,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1833928",
@@ -3296,7 +3245,7 @@
     "location": "Avantika University, Ujjain, Madhya Pradesh, India",
     "city": "Ujjain",
     "state": "Madhya Pradesh",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-02",
     "registrationDeadline": "2027-01-02",
@@ -3305,15 +3254,12 @@
     "teamSize": "1-4",
     "techStack": [
       "Problem Solving",
-      "Creativity",
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills"
+      "Technical Skills"
     ],
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1841367",
@@ -3334,12 +3280,13 @@
     "teamSize": "1",
     "techStack": [
       "Ethical Hacking",
-      "Digital Forensics"
+      "Digital Forensics",
+      "Network Protocol Analysis"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1c56ad13b8b0467ca2c3772566a0fdd2",
@@ -3360,15 +3307,43 @@
     "teamSize": "2-4",
     "techStack": [
       "AI",
-      "ML",
+      "Machine Learning",
       "Blockchain",
-      "Web3",
-      "Open Innovation"
+      "Web3"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1866812",
+    "title": "CADDATHON",
+    "organizer": "Cadd Centre Sriperumbudur",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/caddathon-cadd-centre-sriperumbudur-1866812",
+    "mode": "Hybrid",
+    "location": "CADD Centre, Sriperumbudur, No 1, SRI SAI LAKSHMI NAGAR, Car St, near HDFC BANK, Sri Sai Laksmi Nagar, Nenmeli, Sriperumbudur, Tamil Nadu 602105, Chennai, Tamil Nadu, India",
+    "city": "Chennai",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-01-03",
+    "registrationDeadline": "2027-01-03",
+    "prizeText": "50000 INR; 20000 INR; 10000 INR; 50000 INR; 20000 INR; 10000 INR; 50000 INR; 20000 INR; 10000 INR",
+    "prizeAmountINR": 240000.0,
+    "teamSize": "1-4",
+    "techStack": [
+      "3D Modeling",
+      "3D Rendering",
+      "Embedded Systems Design",
+      "JavaScript",
+      "HTML"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845922",
@@ -3380,7 +3355,7 @@
     "location": "Indian Institute Of Technology, Hyderabad, Hyderabad, Telangana, India",
     "city": "Hyderabad",
     "state": "Telangana",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-09",
     "registrationDeadline": "2027-01-03",
@@ -3390,14 +3365,39 @@
     "techStack": [
       "Smart Contract Development",
       "Blockchain Technology",
-      "Blockchain Development (Ethereum)",
-      "GitHub",
-      "Software Documentation"
+      "Ethereum",
+      "GitHub"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1845849",
+    "title": "Enigma CTF",
+    "organizer": "Indian Institute of Technology (IIT), Hyderabad",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
+    "mode": "Online",
+    "location": "online",
+    "city": null,
+    "state": null,
+    "country": null,
+    "startDate": null,
+    "endDate": "2027-01-05",
+    "registrationDeadline": "2027-01-03",
+    "prizeText": "10000 INR; Winner will be awarded a cash prize and goodies worth 10k; 6500 INR; Runner up will be awarded a cash prize and goodies worth 6.5k; 3500 INR; Second Runner Up will be awarded a cash prize and goodies worth 3.5k",
+    "prizeAmountINR": 20000.0,
+    "teamSize": "1-3",
+    "techStack": [
+      "Ethical Hacking",
+      "Web Application Security"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": false,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845920",
@@ -3426,36 +3426,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1845849",
-    "title": "Enigma CTF",
-    "organizer": "Indian Institute of Technology (IIT), Hyderabad",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/enigma-ctf-elan-nvision-2027-iit-hyderabad-1845849",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-01-05",
-    "registrationDeadline": "2027-01-03",
-    "prizeText": "10000 INR; Winner will be awarded a cash prize and goodies worth 10k; 6500 INR; Runner up will be awarded a cash prize and goodies worth 6.5k; 3500 INR; Second Runner Up will be awarded a cash prize and goodies worth 3.5k",
-    "prizeAmountINR": 20000.0,
-    "teamSize": "1-3",
-    "techStack": [
-      "Ethical Hacking",
-      "Vulnerability Assessment",
-      "Web Application Security Testing",
-      "Vulnerability Research",
-      "Problem Solving"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845850",
@@ -3484,7 +3455,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1859645",
@@ -3496,7 +3467,7 @@
     "location": "Madhav Institute of Technology & Sciences DU Gwalior, Gwalior, Madhya Pradesh, India",
     "city": "Gwalior",
     "state": "Madhya Pradesh",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-17",
     "registrationDeadline": "2027-01-03",
@@ -3504,16 +3475,15 @@
     "prizeAmountINR": null,
     "teamSize": "3-4",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Smart Contract Development",
-      "Cybersecurity Frameworks",
-      "User Experience (UX) Design",
-      "Public Speaking and Presentation Skills"
+      "Artificial Intelligence",
+      "Smart Contracts",
+      "Cybersecurity",
+      "UI/UX Design"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1859609",
@@ -3529,17 +3499,16 @@
     "startDate": null,
     "endDate": "2027-01-03",
     "registrationDeadline": "2027-01-03",
-    "prizeText": "6000 INR; ₹6,000 cash + Smart Watch + Headphones + Wireless Aesthetic Keyboard & Mouse + Free .xyz Domain; 4000 INR; ₹4,000 cash + Tumbler + Keyboard & Mouse + Free .xyz Domain; 2000 INR; ₹2,000 cash + Earbuds; 1000 INR; 1000INR worth Domain",
+    "prizeText": "6000 INR; ₹5,000 Cash  [ Internship Opportunitiy ] Note : Price money. -1000 + ArgosX AI & Human Scan worth ₹22,410 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate; 4000 INR; Fueler Pro worth ₹3,999 + ₹3,000 Cash + ArgosX Pro Scans worth ₹13,050  + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate; 2000 INR; ₹2,000 Cash + ArgosX Pro Scans worth ₹13,050 + Fueler Pro worth ₹3,499 + 3 .xyz Domains worth ₹4,398 + Languify Unlimited Access for 5 Days + Internship Opportunities + 300 Leaderboard Points + Official DevHarbour Project Showcase + Winner Certificate; 1000 INR; 1000INR worth Domain",
     "prizeAmountINR": 13000.0,
     "teamSize": "1",
     "techStack": [
-      "UI/UX Design",
-      "Software Development"
+      "UI/UX Design"
     ],
-    "hasInternship": false,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1852523",
@@ -3551,7 +3520,7 @@
     "location": "Sri Eshwar College of Engineering, Coimbatore, Tamil Nadu, India",
     "city": "Coimbatore",
     "state": "Tamil Nadu",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-28",
     "registrationDeadline": "2027-01-03",
@@ -3559,16 +3528,13 @@
     "prizeAmountINR": 35000.0,
     "teamSize": "4-6",
     "techStack": [
-      "Artificial Intelligence (AI)",
-      "Problem Solving",
-      "Technical Skills",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills"
+      "Artificial Intelligence",
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1845342",
@@ -3589,13 +3555,14 @@
     "teamSize": "1-2",
     "techStack": [
       "Ideation",
-      "Design Thinking",
-      "Problem Solving"
+      "Creative Thinking",
+      "Problem Solving",
+      "Design Thinking"
     ],
-    "hasInternship": false,
+    "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1839499",
@@ -3615,14 +3582,14 @@
     "prizeAmountINR": 150000.0,
     "teamSize": "1-2",
     "techStack": [
-      "Data Science",
       "Data Cleaning",
+      "Data Analysis",
       "Dashboard Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1836653",
@@ -3644,14 +3611,12 @@
     "techStack": [
       "Network Troubleshooting",
       "Wireshark",
-      "Python",
-      "IT Incident Management",
-      "Root Cause Analysis"
+      "Python"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1811016",
@@ -3671,14 +3636,12 @@
     "prizeAmountINR": 30000.0,
     "teamSize": "1",
     "techStack": [
-      "Data Structures and Algorithms",
-      "Problem Solving",
-      "Logical Reasoning"
+      "Data Structures and Algorithms"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "4a726052359d4ba8af95d60e9dc253cf",
@@ -3690,7 +3653,7 @@
     "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
     "city": "Patiala",
     "state": "Punjab",
-    "country": null,
+    "country": "India",
     "startDate": "2027-01-30",
     "endDate": "2027-01-31",
     "registrationDeadline": "2027-01-05",
@@ -3698,10 +3661,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1848744",
@@ -3735,7 +3698,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1801235",
@@ -3754,13 +3717,11 @@
     "prizeText": "10000 INR; 7000 INR; 5000 INR; 2000 INR; 1000 INR; goodies to top performers",
     "prizeAmountINR": 25000.0,
     "teamSize": "1-4",
-    "techStack": [
-      "Project Management"
-    ],
+    "techStack": [],
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847824",
@@ -3789,7 +3750,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1850452",
@@ -3809,7 +3770,7 @@
     "prizeAmountINR": null,
     "teamSize": "1",
     "techStack": [
-      "Artificial Intelligence (AI)",
+      "Artificial Intelligence",
       "Conversational AI",
       "Python",
       "Workflow Automation"
@@ -3817,7 +3778,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1829531",
@@ -3838,12 +3799,42 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
-      "Machine Learning"
+      "Machine Learning",
+      "Computational Modeling"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1858130",
+    "title": "Cloudathon ",
+    "organizer": "Sri Eshwar College of Engineering (SECE)",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/cloudathon-cloudathon-thiran-2027-sri-eshwar-college-of-engineering-sece-1858130",
+    "mode": "Offline",
+    "location": "Sri Eshwar College of Engineering, Coimbatore, Tamil Nadu, India",
+    "city": "Coimbatore",
+    "state": "Tamil Nadu",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-01-28",
+    "registrationDeadline": "2027-01-08",
+    "prizeText": "20000 INR; 10000 INR; 5000 INR",
+    "prizeAmountINR": 35000.0,
+    "teamSize": "5-6",
+    "techStack": [
+      "Internet of Things (IoT)",
+      "Artificial Intelligence (AI)",
+      "Cloud Computing",
+      "Machine Learning",
+      "Problem Solving"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": false,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1863695",
@@ -3853,8 +3844,8 @@
     "url": "https://unstop.com/hackathons/code-guerra-2026-opencode-indian-institute-of-information-technology-iiit-allahabad-1863695",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-08",
@@ -3864,16 +3855,12 @@
     "teamSize": "1",
     "techStack": [
       "Data Structures and Algorithms",
-      "Problem Solving",
-      "Logical Reasoning",
-      "Critical Thinking",
-      "Time Management Techniques",
-      "C++ Programming Language"
+      "C++"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1747120",
@@ -3907,7 +3894,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1849847",
@@ -3930,13 +3917,40 @@
       "Python",
       "Backend Development",
       "JavaScript",
-      "Artificial Intelligence (AI)",
+      "Artificial Intelligence",
       "API Development"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "c0e915a459f9408f872fa193986c5067",
+    "title": "Hackpulse : The heist",
+    "organizer": null,
+    "source": "Devfolio",
+    "url": "https://www.hackpulse.dev/",
+    "mode": "Offline",
+    "location": "University of Engineering & Management (UEM), Jaipur, Jaipur, Rajasthan, India",
+    "city": "Jaipur",
+    "state": "Rajasthan",
+    "country": "India",
+    "startDate": "2027-01-29",
+    "endDate": "2027-01-30",
+    "registrationDeadline": "2027-01-09",
+    "prizeText": "Cash prize",
+    "prizeAmountINR": null,
+    "teamSize": "2-4",
+    "techStack": [
+      "FinTech",
+      "HealthTech",
+      "AI"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": null,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1786997",
@@ -3955,11 +3969,14 @@
     "prizeText": null,
     "prizeAmountINR": null,
     "teamSize": "3-5",
-    "techStack": [],
+    "techStack": [
+      "Ideation",
+      "Problem Solving"
+    ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1817240",
@@ -3978,14 +3995,11 @@
     "prizeText": "20000 INR; 15000 INR; 10000 INR",
     "prizeAmountINR": 45000.0,
     "teamSize": "1-4",
-    "techStack": [
-      "Problem Solving",
-      "Solution Design"
-    ],
+    "techStack": [],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "50e23a48e3964f43878279a3bf81339d",
@@ -3997,7 +4011,7 @@
     "location": "Amal College of Advanced Studies, Nilambur, Myladi, Eranhimangad, Kerala, India",
     "city": "Myladi",
     "state": "Kerala",
-    "country": null,
+    "country": "India",
     "startDate": "2027-02-04",
     "endDate": "2027-02-05",
     "registrationDeadline": "2027-01-10",
@@ -4005,10 +4019,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "7dbe2cf6af89408895023a0379400089",
@@ -4020,7 +4034,7 @@
     "location": "Hamirpur, Himachal Pradesh, India",
     "city": "Hamirpur",
     "state": "Himachal Pradesh",
-    "country": null,
+    "country": "India",
     "startDate": "2027-01-16",
     "endDate": "2027-01-17",
     "registrationDeadline": "2027-01-10",
@@ -4028,10 +4042,36 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867659",
+    "title": "HACK KRMU 6.0",
+    "organizer": "K.R. Mangalam University",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/hack-krmu-60-kr-mangalam-university-1867659",
+    "mode": "Hybrid",
+    "location": "K.R. MANGALAM UNIVERSITY, Gurgaon, Haryana, India",
+    "city": "Gurgaon",
+    "state": "Haryana",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-02-27",
+    "registrationDeadline": "2027-01-10",
+    "prizeText": "100000 INR; 60000 INR; 40000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR; 10000 INR",
+    "prizeAmountINR": 250000.0,
+    "teamSize": "1-4",
+    "techStack": [
+      "Ideation",
+      "Problem Solving"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1865172",
@@ -4059,36 +4099,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1863289",
-    "title": "HACKnSKY 2027",
-    "organizer": "Christ College of Engineering, Irinjalakuda",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/hacknsky-2027-christ-college-of-engineering-irinjalakuda-1863289",
-    "mode": "Offline",
-    "location": "RiverEdge Resort, Athirappilly, Thrissur, Kerala, India",
-    "city": "Thrissur",
-    "state": "Kerala",
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-01-10",
-    "registrationDeadline": "2027-01-10",
-    "prizeText": null,
-    "prizeAmountINR": null,
-    "teamSize": "2",
-    "techStack": [
-      "Artificial Intelligence (AI)",
-      "Data Science Tools",
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Technical Presentations"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856934",
@@ -4109,13 +4120,12 @@
     "teamSize": "1-3",
     "techStack": [
       "Git",
-      "Backend Development",
-      "Web Testing"
+      "Backend Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1846518",
@@ -4135,14 +4145,16 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
+      "Innovation Management",
       "Ideation",
       "Problem Solving",
+      "Teamwork and Collaboration",
       "Project Management"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1842005",
@@ -4168,7 +4180,33 @@
     "hasInternship": true,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1839159",
+    "title": "SKYVEX'26",
+    "organizer": "Technocrats Institute of Technology",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
+    "mode": "Hybrid",
+    "location": "Technocrats Institute Of Technology, Bhopal, Bhopal, Madhya Pradesh, India",
+    "city": "Bhopal",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-01-17",
+    "registrationDeadline": "2027-01-10",
+    "prizeText": "50000 INR; 25000 INR; 11000 INR; 14000 INR",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "3-4",
+    "techStack": [
+      "Problem Solving",
+      "Computer Skills"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1831784",
@@ -4178,8 +4216,8 @@
     "url": "https://unstop.com/hackathons/dsa-war-gla-university-glau-uttar-pradesh-1831784",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-10",
@@ -4191,13 +4229,12 @@
       "Data Structures and Algorithms",
       "Problem Solving",
       "Logical Reasoning",
-      "Sorting Algorithms",
-      "Critical Thinking"
+      "Sorting Algorithms"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856976",
@@ -4226,30 +4263,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "dbea472849f54f6dba58d9495e94e8be",
-    "title": "DevNexus Vidisha",
-    "organizer": null,
-    "source": "Devfolio",
-    "url": "https://devnexus-3.devfolio.co",
-    "mode": "Offline",
-    "location": "V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India",
-    "city": "Vidisha",
-    "state": "Madhya Pradesh",
-    "country": null,
-    "startDate": "2027-01-24",
-    "endDate": "2027-01-24",
-    "registrationDeadline": "2027-01-15",
-    "prizeText": "Grand Prize - for 1st ,2nd and 3rd winners",
-    "prizeAmountINR": null,
-    "teamSize": "1-4",
-    "techStack": [],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "95bf7c6d28f04200b4891984b304bb1a",
@@ -4261,7 +4275,7 @@
     "location": "School of Mobile Computing & Communication, LB Block, Sector 3, Bidhannagar, Kolkata, West Bengal, India",
     "city": "Bidhannagar",
     "state": "West Bengal",
-    "country": null,
+    "country": "India",
     "startDate": "2027-02-27",
     "endDate": "2027-02-28",
     "registrationDeadline": "2027-01-15",
@@ -4269,10 +4283,33 @@
     "prizeAmountINR": null,
     "teamSize": "3-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "dbea472849f54f6dba58d9495e94e8be",
+    "title": "DevNexus Vidisha",
+    "organizer": null,
+    "source": "Devfolio",
+    "url": "https://devnexus-3.devfolio.co",
+    "mode": "Offline",
+    "location": "V V NATU COMPUTER CENTER, SATI Campus, Vidisha, Madhya Pradesh, India",
+    "city": "Vidisha",
+    "state": "Madhya Pradesh",
+    "country": "India",
+    "startDate": "2027-01-24",
+    "endDate": "2027-01-24",
+    "registrationDeadline": "2027-01-15",
+    "prizeText": "Grand Prize - for 1st ,2nd and 3rd winners",
+    "prizeAmountINR": null,
+    "teamSize": "1-4",
+    "techStack": [],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": null,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "2ffe46ed620f46e88380ade076a25d9e",
@@ -4284,7 +4321,7 @@
     "location": "JIS College of Engineering, Barrackpore - Kalyani Expressway, Block A5, Block A, Kalyani, West Bengal, India",
     "city": "Kalyani",
     "state": "West Bengal",
-    "country": null,
+    "country": "India",
     "startDate": "2027-02-05",
     "endDate": "2027-02-06",
     "registrationDeadline": "2027-01-15",
@@ -4292,10 +4329,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "7b8df803f0b1430db71fdfad48ee96d7",
@@ -4307,7 +4344,7 @@
     "location": "National Institute of Technology, Hamirpur (NIT - Hamirpur), NIT, Hamirpur, Himachal Pradesh, India",
     "city": "Hamirpur",
     "state": "Himachal Pradesh",
-    "country": null,
+    "country": "India",
     "startDate": "2027-03-05",
     "endDate": "2027-03-07",
     "registrationDeadline": "2027-01-15",
@@ -4315,10 +4352,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "33792c942aea4a4eac92e3cbdcba6c5b",
@@ -4330,7 +4367,7 @@
     "location": "Kolkata, West Bengal, India",
     "city": "Kolkata",
     "state": "West Bengal",
-    "country": null,
+    "country": "India",
     "startDate": "2027-02-13",
     "endDate": "2027-02-14",
     "registrationDeadline": "2027-01-15",
@@ -4338,10 +4375,10 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856859",
@@ -4355,21 +4392,20 @@
     "state": "Maharashtra",
     "country": "India",
     "startDate": null,
-    "endDate": "2027-03-13",
+    "endDate": "2027-03-12",
     "registrationDeadline": "2027-01-15",
     "prizeText": "25000 INR; Winner of the Agritech Track at LOOP 2.0.; 25000 INR; Winner of the Fintech Track at LOOP 2.0.; 25000 INR; Winner of the Healthcare Track at LOOP 2.0.; 25000 INR; Winner of the Edtech Track at LOOP 2.0.; Participation Certificates for all partipants; 3 months of ElevenLabs Pro Tier for every winning team member. 600,000 credits/month. Worth $297 per member.; 3 months of ElevenLabs Scale Tier for every winning team member. 1.8 million credits/month. Worth $897 per member. Independently judged across all four tracks.; 1 month of free ElevenLabs Creator Tier with 131,000 credits. Worth $22 per eligible participant.",
     "prizeAmountINR": 100000.0,
     "teamSize": "3-5",
     "techStack": [
-      "Agritech",
-      "Fintech",
-      "Healthcare",
-      "Edtech"
+      "Creative Thinking",
+      "Problem Solving",
+      "Innovation Management"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1847292",
@@ -4393,12 +4429,12 @@
       "Autonomous Systems",
       "Natural Language Processing (NLP)",
       "Robotics Control Systems",
-      "Business Process Automation (BPA)"
+      "Business Process Automation"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1839990",
@@ -4419,7 +4455,7 @@
     "teamSize": "2-4",
     "techStack": [
       "Artificial Intelligence",
-      "IoT",
+      "Internet of Things",
       "Robotics",
       "Quantum Computing",
       "Data Science"
@@ -4427,7 +4463,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1770707",
@@ -4448,13 +4484,12 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence",
-      "Problem Solving",
       "GitHub"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1852167",
@@ -4483,7 +4518,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1811349",
@@ -4504,16 +4539,16 @@
     "teamSize": "1",
     "techStack": [
       "GitHub",
+      "UI/UX Design",
       "Python",
       "JavaScript",
       "Java",
-      "TypeScript",
-      "Backend Development"
+      "TypeScript"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "f7babc21a0554c1883c9aed5f810a5e4",
@@ -4525,7 +4560,7 @@
     "location": "Thapar Institute of Engineering & Technology, Bhadson Road, Patiala, Punjab, India",
     "city": "Patiala",
     "state": "Punjab",
-    "country": null,
+    "country": "India",
     "startDate": "2027-02-06",
     "endDate": "2027-02-07",
     "registrationDeadline": "2027-01-18",
@@ -4533,10 +4568,10 @@
     "prizeAmountINR": null,
     "teamSize": "4-5",
     "techStack": [],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1840412",
@@ -4563,14 +4598,14 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "cd4f5f7185d34287a43a12910978e19d",
     "title": "HACK2027",
     "organizer": null,
     "source": "Devfolio",
-    "url": "https://hack2027.devfolio.co",
+    "url": "https://hack2027.in/",
     "mode": "Offline",
     "location": "Saveetha University, Kanchipuram - Chennai Road, Chennai, Tamil Nadu, India",
     "city": "Chennai",
@@ -4586,7 +4621,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1856898",
@@ -4608,12 +4643,14 @@
     "techStack": [
       "Artificial Intelligence",
       "Conversational AI",
-      "API Integration"
+      "System Architecture",
+      "API Integration",
+      "Performance Testing"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1854921",
@@ -4629,8 +4666,8 @@
     "startDate": null,
     "endDate": "2027-01-20",
     "registrationDeadline": "2027-01-20",
-    "prizeText": null,
-    "prizeAmountINR": null,
+    "prizeText": "300000 INR",
+    "prizeAmountINR": 300000.0,
     "teamSize": "1",
     "techStack": [
       "Software Development Life Cycle (SDLC)",
@@ -4642,7 +4679,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1862838",
@@ -4654,7 +4691,7 @@
     "location": "Acharya Shrimannarayan Polytechnic Pipri(m)- Wardha, Pipri, Maharashtra, India",
     "city": "Pipri",
     "state": "Maharashtra",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-20",
     "registrationDeadline": "2027-01-20",
@@ -4662,16 +4699,13 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Engineering Skills",
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Creative Thinking",
-      "Technical Presentations"
+      "Engineering",
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1817243",
@@ -4692,14 +4726,12 @@
     "teamSize": "2-4",
     "techStack": [
       "Artificial Intelligence",
-      "Software Development Life Cycle",
-      "Problem Solving",
-      "Public Speaking"
+      "Software Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1823379",
@@ -4711,7 +4743,7 @@
     "location": "SIMATS Engineering, Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-20",
     "registrationDeadline": "2027-01-20",
@@ -4719,16 +4751,13 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [
-      "Project proposal",
       "System Architecture",
-      "Problem Solving",
-      "Technical Presentations",
-      "Teamwork and Collaboration"
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1865347",
@@ -4749,15 +4778,12 @@
     "teamSize": "1-4",
     "techStack": [
       "Artificial Intelligence (AI)",
-      "Predictive Analytics",
-      "Inventory Management",
-      "Route Optimization",
       "Blockchain Technology"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1842626",
@@ -4777,16 +4803,15 @@
     "prizeAmountINR": null,
     "teamSize": "1-3",
     "techStack": [
-      "Data Analysis Tools",
-      "Data Manipulation",
-      "Data Interpretation",
-      "Data Wrangling",
-      "Statistical Software (R, SPSS, SAS)"
+      "Data Analysis",
+      "Data Engineering",
+      "Machine Learning",
+      "Statistical Software"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1851287",
@@ -4815,7 +4840,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1857389",
@@ -4825,8 +4850,8 @@
     "url": "https://unstop.com/hackathons/hack-devengers-30-devengers-1857389",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-24",
@@ -4835,29 +4860,17 @@
     "prizeAmountINR": 70000.0,
     "teamSize": "1",
     "techStack": [
-      "Problem Solving",
-      "Creativity",
-      "Technical Skills",
-      "User Experience (UX)",
-      "Project Management",
       "HTML",
       "CSS",
       "JavaScript",
-      "Data Structures and Algorithms",
-      "Problem Identification",
-      "OpenStack",
-      "Open-Mindedness",
-      "PowerPoint",
-      "Creative Thinking",
-      "C Programming Language",
-      "C++ Programming Language",
       "Python",
-      "Java"
+      "Java",
+      "C++"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "4470b13a397a413ca598d4413820eee5",
@@ -4869,7 +4882,7 @@
     "location": "Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": "India",
+    "country": null,
     "startDate": "2027-01-31",
     "endDate": "2027-01-31",
     "registrationDeadline": "2027-01-24",
@@ -4877,10 +4890,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1864049",
@@ -4892,7 +4905,7 @@
     "location": "SIMATS Engineering, Saveetha University, Chennai, Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-01-24",
     "registrationDeadline": "2027-01-24",
@@ -4902,14 +4915,12 @@
     "techStack": [
       "Artificial Intelligence (AI)",
       "Problem Solving",
-      "Teamwork and Collaboration",
-      "Innovation Management",
-      "Technical Presentations"
+      "Innovation Management"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1829321",
@@ -4921,7 +4932,7 @@
     "location": "TBA, Delhi, Delhi, India",
     "city": "Delhi",
     "state": "Delhi",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-02-03",
     "registrationDeadline": "2027-01-24",
@@ -4929,16 +4940,14 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [
-      "Technical Skills",
-      "Problem Solving",
       "Innovation Management",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills"
+      "Problem Solving",
+      "Teamwork"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "755318e2e7fd456695cf8fc509faa51e",
@@ -4950,7 +4959,7 @@
     "location": "SRM Institute Of Science And Technology, Bharathi Salai, Ramapuram, Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": "India",
+    "country": null,
     "startDate": "2027-01-29",
     "endDate": "2027-01-30",
     "registrationDeadline": "2027-01-27",
@@ -4958,10 +4967,10 @@
     "prizeAmountINR": null,
     "teamSize": "2-4",
     "techStack": [],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1825823",
@@ -4984,13 +4993,12 @@
       "Artificial Intelligence",
       "Machine Learning",
       "Cybersecurity",
-      "Industrial Automation",
       "Robotics"
     ],
     "hasInternship": true,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1860418",
@@ -5019,7 +5027,7 @@
     "hasInternship": null,
     "perks": [],
     "isFree": false,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1859718",
@@ -5041,14 +5049,12 @@
     "techStack": [
       "Git",
       "SVN",
-      "Cloud Computing",
-      "Software Development",
-      "Version Control"
+      "Cloud Computing"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1852166",
@@ -5060,7 +5066,7 @@
     "location": "IIT Jodhpur, Jodhpur, Rajasthan, India",
     "city": "Jodhpur",
     "state": "Rajasthan",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-02-26",
     "registrationDeadline": "2027-01-31",
@@ -5068,16 +5074,14 @@
     "prizeAmountINR": null,
     "teamSize": "1-6",
     "techStack": [
-      "Machine Learning Concepts",
-      "Artificial Intelligence (AI)",
-      "Problem Solving",
-      "Teamwork and Collaboration",
-      "Creativity"
+      "Machine Learning",
+      "Artificial Intelligence",
+      "Problem Solving"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1853268",
@@ -5087,8 +5091,8 @@
     "url": "https://unstop.com/hackathons/aarambh-the-hr-hackathon-mishuk-labs-1853268",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-01-31",
@@ -5097,18 +5101,14 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Human Resource Management (HRM)",
-      "Human Resources Best Practices",
-      "Artificial Intelligence (AI)",
-      "Workflow Automation",
-      "Business Process Automation (BPA)",
-      "Problem Solving",
-      "Ideation"
+      "Human Resource Management",
+      "Artificial Intelligence",
+      "Workflow Automation"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1832268",
@@ -5118,8 +5118,8 @@
     "url": "https://unstop.com/hackathons/nullorigin-beyond-the-earth-ctf-cyberhx-international-space-cybersecurity-challenge-2027-cyber-hx-1832268",
     "mode": "Online",
     "location": "online",
-    "city": "",
-    "state": "",
+    "city": null,
+    "state": null,
     "country": null,
     "startDate": null,
     "endDate": "2027-02-27",
@@ -5128,16 +5128,16 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Web Application Security Testing",
+      "Web Security",
       "Digital Forensics",
-      "Open Source Intelligence (OSINT)",
+      "OSINT",
       "Vulnerability Assessment",
       "Reverse Engineering"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1817757",
@@ -5147,7 +5147,7 @@
     "url": "https://unstop.com/hackathons/nurn-2026-national-innovation-technology-challenge-pranveer-singh-institute-of-technology-psit-kanpur-1817757",
     "mode": "Online",
     "location": "online",
-    "city": "Kanpur",
+    "city": null,
     "state": null,
     "country": null,
     "startDate": null,
@@ -5160,14 +5160,39 @@
       "Artificial Intelligence",
       "Machine Learning",
       "Mobile Application Development",
+      "C",
       "Python",
-      "React.js",
-      "Cybersecurity"
+      "React.js"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
+  },
+  {
+    "id": "1867333",
+    "title": "Open Terminal Season 1",
+    "organizer": "eleccio",
+    "source": "Unstop",
+    "url": "https://unstop.com/hackathons/open-terminal-season-1-eleccio-1867333",
+    "mode": "Offline",
+    "location": "Microsoft Offices, Delhi, Delhi, India",
+    "city": "Delhi",
+    "state": "Delhi",
+    "country": "India",
+    "startDate": null,
+    "endDate": "2027-03-31",
+    "registrationDeadline": "2027-02-01",
+    "prizeText": "100000 INR; Compete for a total prize pool of ₹1,00,000, along with mentorship, partner credits, exclusive goodies, certificates, and exciting opportunities across five cities.",
+    "prizeAmountINR": 100000.0,
+    "teamSize": "2-4",
+    "techStack": [
+      "UI/UX Prototyping"
+    ],
+    "hasInternship": false,
+    "perks": [],
+    "isFree": true,
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1841253",
@@ -5189,12 +5214,14 @@
     "techStack": [
       "GitHub",
       "Git Version Control",
-      "Software Quality Assurance (QA)"
+      "Software Quality Assurance (QA)",
+      "Software Documentation",
+      "Collaboration Skills"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1844080",
@@ -5216,12 +5243,14 @@
     "techStack": [
       "Artificial Intelligence (AI)",
       "Python",
-      "Software Development Life Cycle (SDLC)"
+      "Software Development Life Cycle (SDLC)",
+      "Problem Solving",
+      "Public Speaking"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1836681",
@@ -5251,7 +5280,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "8cf5de84ec814a8daf7f6c4caf538045",
@@ -5263,7 +5292,7 @@
     "location": "IEM Gurukul Building, EP Block, Sector V, Bidhannagar, Kolkata, West Bengal, India",
     "city": "Bidhannagar",
     "state": "West Bengal",
-    "country": "India",
+    "country": null,
     "startDate": "2027-03-06",
     "endDate": "2027-03-07",
     "registrationDeadline": "2027-02-10",
@@ -5271,10 +5300,10 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1839104",
@@ -5297,13 +5326,12 @@
       "Artificial Intelligence",
       "Machine Learning",
       "Internet of Things",
-      "Robotics",
-      "Innovation Management"
+      "Robotics"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1853844",
@@ -5326,7 +5354,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1853976",
@@ -5346,15 +5374,13 @@
     "prizeAmountINR": null,
     "teamSize": "1-4",
     "techStack": [
-      "Critical Thinking",
-      "Lateral Thinking",
-      "Pattern Recognition",
+      "Problem Solving",
       "Online Research"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1855031",
@@ -5377,13 +5403,12 @@
       "UI/UX Design",
       "API Development",
       "System Scalability",
-      "Mobile Application Development",
-      "Software Development Life Cycle"
+      "Mobile Application Development"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1854313",
@@ -5404,146 +5429,13 @@
     "teamSize": "1-3",
     "techStack": [
       "System Architecture",
-      "System Scalability",
       "Backend Development",
-      "Database Design",
-      "Performance Tuning"
+      "Database Design"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1802090",
-    "title": "CSS Battle",
-    "organizer": "Army Institute of Technology (AIT), Pune",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/css-battle-solutions-2k27-army-institute-of-technology-ait-pune-1802090",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-03-01",
-    "registrationDeadline": "2027-03-01",
-    "prizeText": "15000 INR",
-    "prizeAmountINR": 15000.0,
-    "teamSize": "1",
-    "techStack": [
-      "CSS",
-      "HTML",
-      "UI Design"
-    ],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1802089",
-    "title": "SHE CODE",
-    "organizer": "Army Institute of technology, Pune",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/she-code-solutions-2k27-army-institute-of-technology-pune-1802089",
-    "mode": "Hybrid",
-    "location": "AIT PUNE, Pune, Maharashtra, India",
-    "city": "Pune",
-    "state": "Maharashtra",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2027-03-06",
-    "registrationDeadline": "2027-03-01",
-    "prizeText": "15000 INR",
-    "prizeAmountINR": 15000.0,
-    "teamSize": "1",
-    "techStack": [
-      "Data Structures and Algorithms"
-    ],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1801200",
-    "title": "Code Red",
-    "organizer": "Army Institute of Technology (AIT), Pune",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/code-red-solutions-2k27-army-institute-of-technology-ait-pune-1801200",
-    "mode": "Hybrid",
-    "location": "AIT pune, Pune, Maharashtra, India",
-    "city": "Pune",
-    "state": "Maharashtra",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2027-03-06",
-    "registrationDeadline": "2027-03-01",
-    "prizeText": "12000 INR",
-    "prizeAmountINR": 12000.0,
-    "teamSize": "1",
-    "techStack": [
-      "C++",
-      "Data Structures and Algorithms"
-    ],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1799758",
-    "title": "Ethon",
-    "organizer": "Army Institute of technology, Pune",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/ethon-solutions-2k27-army-institute-of-technology-pune-1799758",
-    "mode": "Offline",
-    "location": "Army Institute Of Technology, Pune, Pune, Maharashtra, India",
-    "city": "Pune",
-    "state": "Maharashtra",
-    "country": "India",
-    "startDate": null,
-    "endDate": "2027-03-05",
-    "registrationDeadline": "2027-03-01",
-    "prizeText": "6000 INR",
-    "prizeAmountINR": 6000.0,
-    "teamSize": "2",
-    "techStack": [
-      "PowerPoint"
-    ],
-    "hasInternship": false,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1799800",
-    "title": "Solidworks",
-    "organizer": "Army Institute of technology, Pune",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/solidworks-solutions-2k27-army-institute-of-technology-pune-1799800",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-03-04",
-    "registrationDeadline": "2027-03-01",
-    "prizeText": null,
-    "prizeAmountINR": null,
-    "teamSize": "1",
-    "techStack": [
-      "SolidWorks",
-      "CAD",
-      "3D Modeling",
-      "Mechanical Design"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "6a9a810d11934e278fe5a13409791cde",
@@ -5555,7 +5447,7 @@
     "location": "Chennai, Tamil Nadu, India",
     "city": "Chennai",
     "state": "Tamil Nadu",
-    "country": "India",
+    "country": null,
     "startDate": "2027-03-28",
     "endDate": "2027-03-30",
     "registrationDeadline": "2027-03-27",
@@ -5563,10 +5455,10 @@
     "prizeAmountINR": null,
     "teamSize": "4-5",
     "techStack": [],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1863433",
@@ -5578,7 +5470,7 @@
     "location": "TBA, New Delhi, Delhi, India",
     "city": "New Delhi",
     "state": "Delhi",
-    "country": null,
+    "country": "India",
     "startDate": null,
     "endDate": "2027-05-15",
     "registrationDeadline": "2027-04-25",
@@ -5587,44 +5479,12 @@
     "teamSize": "2-5",
     "techStack": [
       "Ideation",
-      "Problem Solving",
-      "Creative Thinking",
-      "Teamwork and Collaboration",
-      "Public Speaking and Presentation Skills"
-    ],
-    "hasInternship": null,
-    "perks": [],
-    "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
-  },
-  {
-    "id": "1800395",
-    "title": "Galuxium Nexus V3: The Global AI, Autonomous Systems & Venture SaaS Championship",
-    "organizer": "Galuxium",
-    "source": "Unstop",
-    "url": "https://unstop.com/hackathons/galuxium-nexus-v3-the-global-ai-autonomous-systems-venture-saas-championship-galuxium-1800395",
-    "mode": "Online",
-    "location": "online",
-    "city": null,
-    "state": null,
-    "country": null,
-    "startDate": null,
-    "endDate": "2027-07-31",
-    "registrationDeadline": "2027-07-31",
-    "prizeText": "750000 INR; Enterprise cloud compute grants, AI API inference reserves, and pro developer licenses, exact partner split announced prior to Round 2.; 450000 INR; Enterprise cloud compute grants, AI API inference reserves, and pro developer licenses, exact partner split announced prior to Round 2.; 300000 INR; Enterprise cloud compute grants, AI API inference reserves, and pro developer licenses, exact partner split announced prior to Round 2.",
-    "prizeAmountINR": 1500000.0,
-    "teamSize": "1-3",
-    "techStack": [
-      "SaaS",
-      "Machine Learning",
-      "Software Development",
-      "API Development",
-      "Cloud Computing"
+      "Problem Solving"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "1839978",
@@ -5648,13 +5508,13 @@
       "Artificial Intelligence (AI)",
       "Machine Learning",
       "Mobile Application Development",
-      "React.js",
-      "Adobe Photoshop"
+      "Software as a Service (SaaS)",
+      "React.js"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": true,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "32132",
@@ -5674,14 +5534,14 @@
     "prizeAmountINR": 0.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
+      "Machine Learning",
+      "AI",
       "Productivity"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "32319",
@@ -5701,13 +5561,14 @@
     "prizeAmountINR": 2486763.0,
     "teamSize": null,
     "techStack": [
-      "Machine Learning",
-      "AI"
+      "Beginner Friendly",
+      "Machine Learning/AI",
+      "Social Good"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "32284",
@@ -5727,14 +5588,14 @@
     "prizeAmountINR": 0.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
       "Fintech",
-      "Machine Learning/AI"
+      "Machine Learning",
+      "AI"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31222",
@@ -5755,13 +5616,13 @@
     "teamSize": null,
     "techStack": [
       "Gaming",
-      "Machine Learning",
-      "AI"
+      "Machine Learning/AI",
+      "Social Good"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1eb17-3f68-91c9-50ae-d0c0402dbc6e",
@@ -5786,7 +5647,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a21426-826c-bf81-ff88-7a006e9b89bf",
@@ -5811,7 +5672,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019ec393-69be-a63b-04c3-db014796cd27",
@@ -5834,7 +5695,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a21678-a0ca-08f2-87d3-587aab5170e6",
@@ -5857,7 +5718,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a220c0-103b-3810-1593-f2522b21d38c",
@@ -5882,7 +5743,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "https://www.hackerearth.com/challenges/hackathon/contextcon-remember-everything/",
@@ -5905,7 +5766,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019ebdcf-0a9f-874f-6be7-bd6b1ec311be",
@@ -5928,7 +5789,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019efa0f-7a9a-554b-48cf-dfd63de84b85",
@@ -5951,7 +5812,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1cc2b-a0fe-102d-d789-d5a782efaca6",
@@ -5976,7 +5837,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1a778-7fed-245a-9c81-2ae2863a623b",
@@ -5999,7 +5860,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019ed5df-8f65-6d9c-3d59-c1ec15fbeff8",
@@ -6022,7 +5883,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1315e-f6a6-dd0f-237b-3ecdf0027f3c",
@@ -6033,7 +5894,7 @@
     "mode": "Offline",
     "location": "Los Angeles, CA",
     "city": "Los Angeles",
-    "state": "CA",
+    "state": "California",
     "country": "United States",
     "startDate": "2027-01-16",
     "endDate": "2027-01-17",
@@ -6047,7 +5908,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a19e3c-786a-47c1-3cc5-c28a9a8c4429",
@@ -6070,7 +5931,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "29914",
@@ -6092,12 +5953,14 @@
     "techStack": [
       "Education",
       "Fintech",
-      "Machine Learning/AI"
+      "Machine Learning",
+      "AI",
+      "Data"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019eb85f-06b5-26a0-ef38-176d6b74e7c4",
@@ -6120,7 +5983,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1ea6d-bd72-b084-b7d2-1788204860f1",
@@ -6143,7 +6006,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1e61e-8e83-6137-9d89-cbbd27aa510a",
@@ -6164,14 +6027,13 @@
     "teamSize": null,
     "techStack": [
       "Hardware",
-      "AI",
-      "Diversity",
-      "Beginner"
+      "Artificial Intelligence",
+      "Diversity"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "019f1382-a3ef-5f30-cc4d-aabba0e4506b",
@@ -6191,13 +6053,12 @@
     "prizeAmountINR": null,
     "teamSize": null,
     "techStack": [
-      "Diversity",
-      "Beginner"
+      "Diversity"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1c739-ab84-4663-cf6c-b69aa6d7f30b",
@@ -6209,7 +6070,7 @@
     "location": "Kingston, Ontario",
     "city": "Kingston",
     "state": "Ontario",
-    "country": "Canada",
+    "country": null,
     "startDate": "2027-01-29",
     "endDate": "2027-01-31",
     "registrationDeadline": null,
@@ -6222,7 +6083,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1ea81-dffb-f211-0074-e68bb0b0b1a9",
@@ -6245,7 +6106,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a21442-3088-2704-8a2a-b723595111c4",
@@ -6268,7 +6129,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a1f063-1d49-e51f-c544-77be1abb94d6",
@@ -6291,7 +6152,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a233ae-6e4a-c3b4-6ba8-07f304ed628b",
@@ -6314,7 +6175,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "01a233a5-3586-214a-eb9c-6fa974bd3931",
@@ -6339,7 +6200,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "32213",
@@ -6359,14 +6220,14 @@
     "prizeAmountINR": 0.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
+      "Machine Learning",
+      "AI",
       "Productivity"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "30340",
@@ -6386,13 +6247,14 @@
     "prizeAmountINR": 830000.0,
     "teamSize": null,
     "techStack": [
+      "Beginner Friendly",
       "Databases",
       "DevOps"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "30463",
@@ -6402,7 +6264,7 @@
     "url": "https://developerweek-2027-hackathon.devpost.com/",
     "mode": "Online",
     "location": "Santa Clara Convention Center + Online",
-    "city": "Santa Clara",
+    "city": null,
     "state": null,
     "country": null,
     "startDate": "2027-01-25",
@@ -6414,13 +6276,12 @@
     "techStack": [
       "Enterprise",
       "IoT",
-      "Machine Learning",
-      "AI"
+      "Machine Learning/AI"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31827",
@@ -6440,14 +6301,14 @@
     "prizeAmountINR": 846600.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
-      "Machine Learning/AI",
+      "Machine Learning",
+      "AI",
       "Social Good"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31918",
@@ -6473,7 +6334,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "28629",
@@ -6483,9 +6344,9 @@
     "url": "https://techtotreasure.devpost.com/",
     "mode": "Offline",
     "location": "Tully Community Branch Library",
-    "city": "Tully Community Branch Library",
-    "state": null,
-    "country": null,
+    "city": "San Jose",
+    "state": "CA",
+    "country": "United States",
     "startDate": "2027-03-03",
     "endDate": "2027-03-10",
     "registrationDeadline": null,
@@ -6493,14 +6354,13 @@
     "prizeAmountINR": 37350.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
       "Education",
       "Social Good"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31535",
@@ -6520,14 +6380,12 @@
     "prizeAmountINR": 415000.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
-      "Open Ended",
       "Productivity"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31800",
@@ -6547,14 +6405,13 @@
     "prizeAmountINR": 58100.0,
     "teamSize": null,
     "techStack": [
-      "Beginner Friendly",
       "Education",
       "Social Good"
     ],
-    "hasInternship": null,
+    "hasInternship": true,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "31134",
@@ -6580,7 +6437,7 @@
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "29135",
@@ -6601,13 +6458,14 @@
     "teamSize": null,
     "techStack": [
       "Low/No Code",
-      "Machine Learning/AI",
+      "Machine Learning",
+      "AI",
       "Web"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "30455",
@@ -6627,12 +6485,14 @@
     "prizeAmountINR": 58515.0,
     "teamSize": null,
     "techStack": [
+      "Beginner Friendly",
+      "Open Ended",
       "Education"
     ],
-    "hasInternship": false,
+    "hasInternship": null,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
     "id": "27097",
@@ -6655,17 +6515,17 @@
       "Communication",
       "Databases"
     ],
-    "hasInternship": null,
+    "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   },
   {
-    "id": "32062",
-    "title": "CodeTheCure Winter Hackathon: Advancing the Future of Oncology",
-    "organizer": "CodeTheCure",
+    "id": "32390",
+    "title": "Larpathon",
+    "organizer": "Ronak Sarda",
     "source": "Devpost",
-    "url": "https://codethecure-winter-hackathon.devpost.com/",
+    "url": "https://larpathon1.devpost.com/",
     "mode": "Online",
     "location": "Online",
     "city": null,
@@ -6674,17 +6534,17 @@
     "startDate": null,
     "endDate": null,
     "registrationDeadline": null,
-    "prizeText": "$0",
-    "prizeAmountINR": 0.0,
+    "prizeText": "₹ 0",
+    "prizeAmountINR": null,
     "teamSize": null,
     "techStack": [
-      "Education",
-      "Health",
-      "Oncology"
+      "Machine Learning",
+      "AI",
+      "Voice Skills"
     ],
     "hasInternship": false,
     "perks": [],
     "isFree": null,
-    "scrapedAt": "2026-12-15T20:34:11.073138Z"
+    "scrapedAt": "2026-12-16T12:39:09.953679Z"
   }
 ]
